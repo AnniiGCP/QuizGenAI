@@ -1,0 +1,16 @@
+```mermaid
+flowchart TD
+    push["Git Push / PR<br/>Trigger"]
+    stage_0["Backend Api Quality Gate<br/>Automated Check"]
+    stage_1["Checkout Code<br/>Automated Check"]
+    stage_2["Codebrain Ci<br/>Automated Check"]
+    stage_3["Install Dependencies<br/>Automated Check"]
+    stage_4["Run Backend Tests<br/>Automated Check"]
+    stage_5["Set Up Python 3.11<br/>Automated Check"]
+    push -->|Pass| stage_0
+    stage_0 -->|Pass| stage_1
+    stage_1 -->|Pass| stage_2
+    stage_2 -->|Pass| stage_3
+    stage_3 -->|Pass| stage_4
+    stage_4 -->|Pass| stage_5
+```

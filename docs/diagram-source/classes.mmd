@@ -1,0 +1,14 @@
+```mermaid
+flowchart TD
+    cls_0["class InputType<br/>Data Class"]
+    cls_1["class DifficultyLevel<br/>Data Class"]
+    cls_2["class GenerateQuizRequest<br/>validate_input_payload, validate_input_payload"]
+    cls_3["class ExplainRequest<br/>validate_input_payload"]
+    cls_4["class ExplainResponse<br/>Data Class"]
+    fn_0["def use_db_leaderboard()<br/>Function"]
+    fn_1["def startup_event()<br/>Function"]
+    fn_2["def read_root()<br/>Function"]
+    cls_0 -->|invokes| fn_0
+    cls_0 -->|invokes| fn_1
+    cls_0 -->|invokes| fn_2
+```

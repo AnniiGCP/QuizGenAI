@@ -1,0 +1,16 @@
+```mermaid
+flowchart TD
+    api_client["Client / Frontend<br/>HTTP / REST Request"]
+    api_route["Route Dispatcher<br/>16 Endpoints"]
+    api_val["Schema Validation<br/>Pydantic / TypeGuard"]
+    api_handler["Controller / Handler<br/>Domain Logic Handler"]
+    api_service["Service Layer<br/>Business Processing"]
+    api_resp["Client Response<br/>JSON Payload / Status"]
+    api_db["Data Access / Store<br/>ORM / SQL Query"]
+    api_client -->|HTTP Call| api_route
+    api_route -->|Parses| api_val
+    api_val -->|Validated| api_handler
+    api_handler -->|Invokes| api_service
+    api_service -->|Formats| api_resp
+    api_service -->|Persists| api_db
+```

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" width="100%" height="700px" style="background:#090d16; border-radius:12px; font-family:system-ui,-apple-system,sans-serif;">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" />
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+  <text x="400.0" y="28" fill="#94a3b8" font-size="12" font-weight="600" text-anchor="middle" letter-spacing="1">QUIZGENAI DATABASE SCHEMA TREE</text>
+  <path d="M 275.0 80.0 L 315.0 80.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="295.0" y="76.0" fill="#94a3b8" font-size="10" font-weight="500" text-anchor="middle">schema</text>
+  <path d="M 485.0 80.0 L 525.0 80.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="505.0" y="76.0" fill="#94a3b8" font-size="10" font-weight="500" text-anchor="middle">fields</text>
+  <path d="M 190.0 110 C 190.0 140.0, 190.0 140.0, 190.0 170" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="190.0" y="136.0" fill="#94a3b8" font-size="10" font-weight="500" text-anchor="middle">schema</text>
+  <path d="M 275.0 200.0 L 315.0 200.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="295.0" y="196.0" fill="#94a3b8" font-size="10" font-weight="500" text-anchor="middle">fields</text>
+  <path d="M 190.0 110 C 190.0 140.0, 610.0 140.0, 610.0 170" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="400.0" y="136.0" fill="#94a3b8" font-size="10" font-weight="500" text-anchor="middle">schema</text>
+  <path d="M 610.0 230 C 610.0 260.0, 190.0 260.0, 190.0 290" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="400.0" y="256.0" fill="#94a3b8" font-size="10" font-weight="500" text-anchor="middle">fields</text>
+  <path d="M 190.0 110 C 190.0 200.0, 400.0 200.0, 400.0 290" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="295.0" y="196.0" fill="#94a3b8" font-size="10" font-weight="500" text-anchor="middle">schema</text>
+  <path d="M 485.0 320.0 L 525.0 320.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="505.0" y="316.0" fill="#94a3b8" font-size="10" font-weight="500" text-anchor="middle">fields</text>
+  <path d="M 190.0 110 C 190.0 260.0, 190.0 260.0, 190.0 410" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="190.0" y="256.0" fill="#94a3b8" font-size="10" font-weight="500" text-anchor="middle">schema</text>
+  <path d="M 275.0 440.0 L 315.0 440.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="295.0" y="436.0" fill="#94a3b8" font-size="10" font-weight="500" text-anchor="middle">fields</text>
+  <path d="M 190.0 110 C 190.0 260.0, 610.0 260.0, 610.0 410" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="400.0" y="256.0" fill="#94a3b8" font-size="10" font-weight="500" text-anchor="middle">schema</text>
+  <path d="M 610.0 470 C 610.0 500.0, 400.0 500.0, 400.0 530" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="505.0" y="496.0" fill="#94a3b8" font-size="10" font-weight="500" text-anchor="middle">fields</text>
+  <g filter="url(#shadow)">
+    <rect x="105.0" y="50" width="170" height="60" rx="8" fill="#0d261e" stroke="#059669" stroke-width="1.5" />
+    <rect x="111.0" y="56" width="4" height="48" rx="2" fill="#10b981" />
+    <text x="123.0" y="76" fill="#f8fafc" font-size="12" font-weight="700">Database: Relational D</text>
+    <text x="123.0" y="94" fill="#94a3b8" font-size="10">6 Persistent Entities</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="315.0" y="50" width="170" height="60" rx="8" fill="#18182e" stroke="#4f46e5" stroke-width="1.5" />
+    <rect x="321.0" y="56" width="4" height="48" rx="2" fill="#6366f1" />
+    <text x="333.0" y="76" fill="#f8fafc" font-size="12" font-weight="700">Table: User</text>
+    <text x="333.0" y="94" fill="#94a3b8" font-size="10">PK: id - 0 cols</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="525.0" y="50" width="170" height="60" rx="8" fill="#0f1c2e" stroke="#2563eb" stroke-width="1.5" />
+    <rect x="531.0" y="56" width="4" height="48" rx="2" fill="#3b82f6" />
+    <text x="543.0" y="76" fill="#f8fafc" font-size="12" font-weight="700">Columns: User</text>
+    <text x="543.0" y="94" fill="#94a3b8" font-size="10">Schema attributes</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="105.0" y="170" width="170" height="60" rx="8" fill="#18182e" stroke="#4f46e5" stroke-width="1.5" />
+    <rect x="111.0" y="176" width="4" height="48" rx="2" fill="#6366f1" />
+    <text x="123.0" y="196" fill="#f8fafc" font-size="12" font-weight="700">Table: QuizBeginner</text>
+    <text x="123.0" y="214" fill="#94a3b8" font-size="10">PK: id - 0 cols</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="315.0" y="170" width="170" height="60" rx="8" fill="#0f1c2e" stroke="#2563eb" stroke-width="1.5" />
+    <rect x="321.0" y="176" width="4" height="48" rx="2" fill="#3b82f6" />
+    <text x="333.0" y="196" fill="#f8fafc" font-size="12" font-weight="700">Columns: QuizBeginner</text>
+    <text x="333.0" y="214" fill="#94a3b8" font-size="10">Schema attributes</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="525.0" y="170" width="170" height="60" rx="8" fill="#18182e" stroke="#4f46e5" stroke-width="1.5" />
+    <rect x="531.0" y="176" width="4" height="48" rx="2" fill="#6366f1" />
+    <text x="543.0" y="196" fill="#f8fafc" font-size="12" font-weight="700">Table: QuizIntermediat</text>
+    <text x="543.0" y="214" fill="#94a3b8" font-size="10">PK: id - 0 cols</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="105.0" y="290" width="170" height="60" rx="8" fill="#0f1c2e" stroke="#2563eb" stroke-width="1.5" />
+    <rect x="111.0" y="296" width="4" height="48" rx="2" fill="#3b82f6" />
+    <text x="123.0" y="316" fill="#f8fafc" font-size="12" font-weight="700">Columns: QuizIntermedi</text>
+    <text x="123.0" y="334" fill="#94a3b8" font-size="10">Schema attributes</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="315.0" y="290" width="170" height="60" rx="8" fill="#18182e" stroke="#4f46e5" stroke-width="1.5" />
+    <rect x="321.0" y="296" width="4" height="48" rx="2" fill="#6366f1" />
+    <text x="333.0" y="316" fill="#f8fafc" font-size="12" font-weight="700">Table: QuizAdvanced</text>
+    <text x="333.0" y="334" fill="#94a3b8" font-size="10">PK: id - 0 cols</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="525.0" y="290" width="170" height="60" rx="8" fill="#0f1c2e" stroke="#2563eb" stroke-width="1.5" />
+    <rect x="531.0" y="296" width="4" height="48" rx="2" fill="#3b82f6" />
+    <text x="543.0" y="316" fill="#f8fafc" font-size="12" font-weight="700">Columns: QuizAdvanced</text>
+    <text x="543.0" y="334" fill="#94a3b8" font-size="10">Schema attributes</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="105.0" y="410" width="170" height="60" rx="8" fill="#18182e" stroke="#4f46e5" stroke-width="1.5" />
+    <rect x="111.0" y="416" width="4" height="48" rx="2" fill="#6366f1" />
+    <text x="123.0" y="436" fill="#f8fafc" font-size="12" font-weight="700">Table: QuizOverall</text>
+    <text x="123.0" y="454" fill="#94a3b8" font-size="10">PK: id - 0 cols</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="315.0" y="410" width="170" height="60" rx="8" fill="#0f1c2e" stroke="#2563eb" stroke-width="1.5" />
+    <rect x="321.0" y="416" width="4" height="48" rx="2" fill="#3b82f6" />
+    <text x="333.0" y="436" fill="#f8fafc" font-size="12" font-weight="700">Columns: QuizOverall</text>
+    <text x="333.0" y="454" fill="#94a3b8" font-size="10">Schema attributes</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="525.0" y="410" width="170" height="60" rx="8" fill="#18182e" stroke="#4f46e5" stroke-width="1.5" />
+    <rect x="531.0" y="416" width="4" height="48" rx="2" fill="#6366f1" />
+    <text x="543.0" y="436" fill="#f8fafc" font-size="12" font-weight="700">Table: AuthToken</text>
+    <text x="543.0" y="454" fill="#94a3b8" font-size="10">PK: id - 0 cols</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="315.0" y="530" width="170" height="60" rx="8" fill="#0f1c2e" stroke="#2563eb" stroke-width="1.5" />
+    <rect x="321.0" y="536" width="4" height="48" rx="2" fill="#3b82f6" />
+    <text x="333.0" y="556" fill="#f8fafc" font-size="12" font-weight="700">Columns: AuthToken</text>
+    <text x="333.0" y="574" fill="#94a3b8" font-size="10">Schema attributes</text>
+  </g>
+</svg>

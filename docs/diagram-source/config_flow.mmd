@@ -1,0 +1,8 @@
+```mermaid
+flowchart TD
+    env_file[".env / OS Env<br/>13 Variables"]
+    loader["Config Loader<br/>Runtime Ingestion"]
+    app_cfg["Application Context<br/>Scoped Settings"]
+    env_file -->|Loads| loader
+    loader -->|Injects| app_cfg
+```

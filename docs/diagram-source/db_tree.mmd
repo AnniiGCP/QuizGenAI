@@ -1,0 +1,28 @@
+```mermaid
+flowchart TD
+    db_root["Database: Relational Database (SQL)<br/>6 Persistent Entities"]
+    tbl_0["Table: User<br/>PK: id - 0 cols"]
+    cols_0["Columns: User<br/>Schema attributes"]
+    tbl_1["Table: QuizBeginner<br/>PK: id - 0 cols"]
+    cols_1["Columns: QuizBeginner<br/>Schema attributes"]
+    tbl_2["Table: QuizIntermediate<br/>PK: id - 0 cols"]
+    cols_2["Columns: QuizIntermediate<br/>Schema attributes"]
+    tbl_3["Table: QuizAdvanced<br/>PK: id - 0 cols"]
+    cols_3["Columns: QuizAdvanced<br/>Schema attributes"]
+    tbl_4["Table: QuizOverall<br/>PK: id - 0 cols"]
+    cols_4["Columns: QuizOverall<br/>Schema attributes"]
+    tbl_5["Table: AuthToken<br/>PK: id - 0 cols"]
+    cols_5["Columns: AuthToken<br/>Schema attributes"]
+    db_root -->|schema| tbl_0
+    tbl_0 -->|fields| cols_0
+    db_root -->|schema| tbl_1
+    tbl_1 -->|fields| cols_1
+    db_root -->|schema| tbl_2
+    tbl_2 -->|fields| cols_2
+    db_root -->|schema| tbl_3
+    tbl_3 -->|fields| cols_3
+    db_root -->|schema| tbl_4
+    tbl_4 -->|fields| cols_4
+    db_root -->|schema| tbl_5
+    tbl_5 -->|fields| cols_5
+```

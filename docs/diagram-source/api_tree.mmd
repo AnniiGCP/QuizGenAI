@@ -1,0 +1,26 @@
+```mermaid
+flowchart TD
+    api_root["API Gateway<br/>16 Total Routes"]
+    grp_0["/root Routes<br/>1 endpoints"]
+    ep_0_0["GET /<br/>read_root()"]
+    grp_1["/register Routes<br/>1 endpoints"]
+    ep_1_0["POST /register<br/>register()"]
+    grp_2["/login Routes<br/>1 endpoints"]
+    ep_2_0["POST /login<br/>login()"]
+    grp_3["/me Routes<br/>1 endpoints"]
+    ep_3_0["GET /me<br/>me()"]
+    grp_4["/profile Routes<br/>2 endpoints"]
+    ep_4_0["GET /profile<br/>get_profile()"]
+    ep_4_1["PUT /profile<br/>update_profile()"]
+    api_root -->|group| grp_0
+    grp_0 -->|route| ep_0_0
+    api_root -->|group| grp_1
+    grp_1 -->|route| ep_1_0
+    api_root -->|group| grp_2
+    grp_2 -->|route| ep_2_0
+    api_root -->|group| grp_3
+    grp_3 -->|route| ep_3_0
+    api_root -->|group| grp_4
+    grp_4 -->|route| ep_4_0
+    grp_4 -->|route| ep_4_1
+```

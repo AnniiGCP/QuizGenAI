@@ -1,0 +1,12 @@
+```mermaid
+flowchart TD
+    input["Input Request<br/>Incoming payload"]
+    validation["Schema Validation<br/>Data Sanity"]
+    processing["Business Processing<br/>Single Page Application (React)"]
+    storage["Data Persistence<br/>State Store"]
+    output["Response Payload<br/>Serialized Result"]
+    input -->|Submits| validation
+    validation -->|Valid| processing
+    processing -->|Writes| storage
+    processing -->|Delivers| output
+```

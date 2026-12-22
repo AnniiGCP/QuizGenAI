@@ -1,0 +1,13 @@
+{
+  "1": {
+    "section_id": 1,
+    "canonical_id": 1,
+    "title": "Project Overview",
+    "filename": "01-project-overview.md",
+    "status": "COMPLETE",
+    "is_complete": true,
+    "model_used": "deterministic_fallback",
+    "run_id": "run_20261031043941_76823a",
+    "timestamp": "2026-10-31T04:42:02.180636+00:00"
+  }
+}

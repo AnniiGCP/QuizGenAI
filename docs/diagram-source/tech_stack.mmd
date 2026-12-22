@@ -1,0 +1,12 @@
+```mermaid
+flowchart TD
+    langs["Languages<br/>other, markdown, json"]
+    frameworks["Frameworks<br/>React, TailwindCSS"]
+    libs["Key Libraries<br/>@eslint/js, eslint, globals"]
+    db_layer["Database Layer<br/>Relational Database (SQL)"]
+    pkg_mgr["Packaging & Build<br/>npm, pip"]
+    langs -->|Implements| frameworks
+    frameworks -->|Imports| libs
+    frameworks -->|Persists| db_layer
+    langs -->|Managed by| pkg_mgr
+```

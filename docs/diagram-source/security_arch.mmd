@@ -1,0 +1,8 @@
+```mermaid
+flowchart TD
+    client["Client Request<br/>Credentials / Token"]
+    guard["Security Guard<br/>JWT (JSON Web Token)"]
+    resource["Protected Resource<br/>Authorized Context"]
+    client -->|Authenticates| guard
+    guard -->|Grants Access| resource
+```

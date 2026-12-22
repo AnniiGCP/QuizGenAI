@@ -1,0 +1,21 @@
+```mermaid
+flowchart TD
+    client["Client / Browser<br/>HTTP / WebSocket Requests"]
+    fe_pages["UI Pages & Views (React)<br/>Client Routing & State"]
+    fe_comp["Reusable UI Components<br/>Component Hierarchy"]
+    api_router["API Routing Layer (API Service)<br/>16 Routes"]
+    auth_middleware["Middleware & Auth Guards<br/>JWT (JSON Web Token)"]
+    biz_services["Business Domain Services<br/>Core Business Logic & Handlers"]
+    data_models["ORM / Data Models<br/>6 Entities"]
+    db_store["Database (Relational Database (SQL))<br/>Persistent Storage Engine"]
+    ext_ai["AI / LLM Providers<br/>Language Models & Inference"]
+    client -->|Interacts| fe_pages
+    fe_pages -->|Renders| fe_comp
+    fe_pages -->|REST / JSON| api_router
+    fe_comp -->|REST / JSON| api_router
+    api_router -->|Validates| auth_middleware
+    auth_middleware -->|Dispatches| biz_services
+    biz_services -->|Data Access| data_models
+    data_models -->|Reads / Writes| db_store
+    biz_services -->|Invokes| ext_ai
+```

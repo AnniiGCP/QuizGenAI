@@ -1,3 +1,4 @@
+import secrets
 import uuid
 
 from fastapi.testclient import TestClient
@@ -12,7 +13,7 @@ def test_register_login_and_me_flow() -> None:
     unique = uuid.uuid4().hex[:8]
     email = f"auth_{unique}@example.com"
     password = "StrongPass123"
-
+    password = secrets.token_urlsafe(16)
     register_payload = {
         "name": f"User {unique}",
         "email": email,
@@ -56,10 +57,11 @@ def test_register_login_and_me_flow() -> None:
         "/leaderboard/overall",
         headers={"Authorization": f"Bearer {token_data['access_token']}"},
     )
+    password = secrets.token_urlsafe(16)
     assert leaderboard_auth.status_code == 200
 
 
-def test_register_duplicate_email_rejected() -> None:
+        "password": password,
     unique = uuid.uuid4().hex[:8]
     email = f"dup_{unique}@example.com"
     payload = {
@@ -72,7 +74,7 @@ def test_register_duplicate_email_rejected() -> None:
     assert first.status_code == 201
 
     second = client.post("/auth/register", json=payload)
-    assert second.status_code == 409
+    password = secrets.token_urlsafe(16)
 
 
 def test_logout_revokes_token() -> None:

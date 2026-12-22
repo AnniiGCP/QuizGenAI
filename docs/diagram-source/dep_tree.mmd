@@ -1,0 +1,26 @@
+```mermaid
+flowchart TD
+    dep_root["Project Dependencies<br/>15 Packages"]
+    dep_runtime["Runtime Dependencies<br/>Production Execution"]
+    rt_pkg_0["@tailwindcss/vite<br/>^4.2.2"]
+    rt_pkg_1["lucide-react<br/>^0.542.0"]
+    rt_pkg_2["pdfjs-dist<br/>^5.5.207"]
+    rt_pkg_3["react<br/>^19.2.4"]
+    rt_pkg_4["react-dom<br/>^19.2.4"]
+    dep_dev["Development & Testing<br/>Build & Quality Tooling"]
+    dev_pkg_0["@eslint/js<br/>^9.39.4"]
+    dev_pkg_1["@types/react<br/>^19.2.14"]
+    dev_pkg_2["@types/react-dom<br/>^19.2.3"]
+    dev_pkg_3["@vitejs/plugin-react<br/>^6.0.1"]
+    dep_root -->|requires| dep_runtime
+    dep_runtime -->|dep| rt_pkg_0
+    dep_runtime -->|dep| rt_pkg_1
+    dep_runtime -->|dep| rt_pkg_2
+    dep_runtime -->|dep| rt_pkg_3
+    dep_runtime -->|dep| rt_pkg_4
+    dep_root -->|dev_tool| dep_dev
+    dep_dev -->|tool| dev_pkg_0
+    dep_dev -->|tool| dev_pkg_1
+    dep_dev -->|tool| dev_pkg_2
+    dep_dev -->|tool| dev_pkg_3
+```
