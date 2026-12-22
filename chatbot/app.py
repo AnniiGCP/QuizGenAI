@@ -1,3 +1,4 @@
+import os
 from flask import Flask, request, jsonify
 from flask_cors import CORS 
 import requests
@@ -5,7 +6,7 @@ import requests
 app = Flask(__name__)
 CORS(app)
 
-API_KEY = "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"
+API_KEY = os.environ.get("NVIDIA_API_KEY")
 API_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
 
 system_prompt = {
